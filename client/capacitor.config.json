@@ -1,0 +1,8 @@
+{
+  "appId": "com.abispro.dtuportal",
+  "appName": "IB Controller",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}
